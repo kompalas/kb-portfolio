@@ -102,7 +102,7 @@
 .progress {
   display: grid;
   width: 100%;
-  grid-template-columns: repeat(12, minmax(8px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(8px, 1fr));
   gap: 4px;
 }
 
@@ -139,7 +139,7 @@
 .detailText {
   width: min(100%, 44rem);
   max-width: 44rem;
-  margin: 0 auto;
+  margin: 0 auto 16px;
   text-align: left;
   line-height: 1.75;
   font-weight: 400;

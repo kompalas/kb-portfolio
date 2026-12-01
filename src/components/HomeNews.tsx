@@ -13,31 +13,85 @@ const greekCareerItems: Record<string, { title: string; text: string }> = {
     title: "Ανάληψη καθηκόντων Επιστημονικού Συμβούλου στο ΕΛΚΑΚ, Αθήνα",
     text: "Έναρξη υπηρεσίας στο τμήμα Πληροφορικής του ΕΛΚΑΚ.",
   },
-  "Completed my post-doc at the University of Patras (CEID)": {
-    title: "Ολοκλήρωση μεταδιδακτορικής έρευνας στο Πανεπιστήμιο Πατρών (CEID)",
-    text: "Ευχαριστώ τους συναδέλφους και τους φοιτητές στο CEID για τη συνεργασία.",
+  "Completed my post-doc at the Computer Engineering & Informatics Department (CEID), University of Patras": {
+    title: "Ολοκλήρωση μεταδιδακτορικής έρευνας στο Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID), Πανεπιστήμιο Πατρών",
+    text: "Ευχαριστώ τους συναδέλφους και τους φοιτητές στο Πανεπιστήμιο Πατρών για τη συνεργασία.",
   },
-  "Started as a post-doctoral researcher at the University of Patras (CEID)": {
-    title: "Έναρξη μεταδιδακτορικής έρευνας στο Πανεπιστήμιο Πατρών (CEID)",
+  "Started as a post-doctoral researcher at the Computer Engineering & Informatics Department (CEID), University of Patras": {
+    title: "Έναρξη μεταδιδακτορικής έρευνας στο Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID), Πανεπιστήμιο Πατρών",
     text: "Ανάληψη ηγετικού ρόλου στο έργο AutoPNN.",
   },
-  "Completed my doctoral research at Karlsruhe Institute of Technology (KIT)": {
-    title: "Ολοκλήρωση διδακτορικής έρευνας στο KIT",
-    text: "Ευχαριστώ τους συναδέλφους και συνεργάτες στο KIT για την υποστήριξη και τη συνεργασία.",
+  "Completed my PhD at KIT-CES jointly with the Physics Department, AUTH": {
+    title: "Ολοκλήρωση διδακτορικού στο KIT-CES σε συνεργασία με το Τμήμα Φυσικής του AUTH",
+    text: "Ευχαριστώ τους συναδέλφους και συνεργάτες στο KIT-CES για την υποστήριξη και τη συνεργασία.",
   },
-  "Started doctoral research at Karlsruhe Institute of Technology (KIT)": {
-    title: "Έναρξη διδακτορικής έρευνας στο KIT",
-    text: "Έναρξη στο KIT, ένα έτος μετά την έναρξη του διδακτορικού στο Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης.",
+  "Started doctoral research at the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT)": {
+    title: "Έναρξη διδακτορικής έρευνας στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT)",
+    text: "Έναρξη στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT), ένα έτος μετά την έναρξη του διδακτορικού στο Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH).",
   },
-  "Started my PhD at Aristotle University of Thessaloniki (AUTH)": {
-    title: "Έναρξη διδακτορικού στο Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
-    text: "Έναρξη διδακτορικών σπουδών στην Πληροφορική/Μηχανική Η.Υ., με κοινή σύνδεση με το KIT.",
+  "Started my PhD at the Physics Department, Aristotle University of Thessaloniki (AUTH)": {
+    title: "Έναρξη διδακτορικού στο Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
+    text: "Έναρξη διδακτορικών σπουδών στην Πληροφορική/Μηχανική Η.Υ., με κοινή σύνδεση με την Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT).",
+  },
+  "Officially joined the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT) as a doctoral candidate & research associate": {
+    title: "Επίσημη ένταξη στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT) ως υποψήφιος διδάκτορας και ερευνητικός συνεργάτης",
+    text: "Ένταξη στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT) για συνέχιση του διδακτορικού σε συνεργασία με το Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH).",
+  },
+};
+
+const greekTeachingItems: Record<string, { title: string; text: string }> = {
+  'Supervised Master\'s thesis "Slimmable Neural Networks" completed at KIT-CES': {
+    title: 'Ολοκλήρωση επίβλεψης μεταπτυχιακής εργασίας "Slimmable Neural Networks" στο KIT-CES',
+    text: "Ολοκλήρωση της επίβλεψης στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT).",
+  },
+};
+
+const greekPaperItems: Record<string, { title: string; text: string }> = {
+  '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" published at ASP-DAC 2027': {
+    title: '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" δημοσιεύτηκε στο ASP-DAC 2027',
+    text: "Δημοσίευση στα πρακτικά του 32ου Συνεδρίου Σχεδιασμού Αυτοματισμού Ασίας και Νότιου Ειρηνικού (ASP-DAC).",
+  },
+};
+
+const greekTalkItems: Record<string, { title: string; text: string }> = {
+  '"Diverse DNN Compression for Edge AI Accelerators" presented at Smart-Plant IEEE Seasonal School': {
+    title: "Προσκεκλημένη ομιλία: Diverse DNN Compression for Edge AI Accelerators στο Smart-Plant IEEE Seasonal School",
+    text: "Προσκεκλημένη ομιλία στη Θεσσαλονίκη, Ελλάδα.",
+  },
+  '"Differentiable Slimming for Memory-Efficient Transformers" presented at Embedded Systems Week (ESWeek)': {
+    title: "Differentiable Slimming for Memory-Efficient Transformers στο Embedded Systems Week (ESWeek)",
+    text: "Ομιλία σε συνέδριο στο Αμβούργο, Γερμανία.",
+  },
+  '"Approximate Decision Trees for ML Classification on Tiny Printed Circuits" presented at the 23rd ISQED': {
+    title: "Approximate Decision Trees for ML Classification on Tiny Printed Circuits στο 23ο ISQED",
+    text: "Ομιλία σε συνέδριο στο Σαν Φρανσίσκο, ΗΠΑ (διαδικτυακά).",
+  },
+  '"Fatigue Detection Using Deep Long Short-Term Memory Autoencoders" presented at MOCAST 2021': {
+    title: "Fatigue Detection Using Deep Long Short-Term Memory Autoencoders στο MOCAST 2021",
+    text: "Ομιλία σε συνέδριο στη Θεσσαλονίκη, Ελλάδα.",
+  },
+  'Presented "Holistic Bespoke Approximation for Printed ML Classifiers" at IEEE European Test Symposium': {
+    title: "Παρουσίαση του Holistic Bespoke Approximation for Printed ML Classifiers στο IEEE European Test Symposium",
+    text: "Συμμετοχή στο ETS στο Ταλίν της Εσθονίας ως συγγραφέας της εργασίας.",
+  },
+  '"ECG Analysis and Heartbeat Classification Based on Shallow Neural Networks" presented at MOCAST 2019': {
+    title: "ECG Analysis and Heartbeat Classification Based on Shallow Neural Networks στο MOCAST 2019",
+    text: "Ομιλία σε συνέδριο στη Θεσσαλονίκη, Ελλάδα.",
+  },
+  '"Implementation of Shallow NNs for ECG Analysis and Heartbeat Classification" presented at the 2nd Conference for Undergraduate Research in Physics (SPEF)': {
+    title: "Προσκεκλημένη ομιλία: Implementation of Shallow NNs for ECG Analysis and Heartbeat Classification στο 2nd Conference for Undergraduate Research in Physics (SPEF)",
+    text: "Προσκεκλημένη ομιλία στη Θεσσαλονίκη, Ελλάδα.",
   },
 };
 
 function localizedItem(item: (typeof news)[number], locale: Locale) {
   if (locale !== "el") return item;
   if (item.tag === "Career") return greekCareerItems[item.title] ?? item;
+  if (item.tag === "Talk") return greekTalkItems[item.title] ?? item;
+  if (item.tag === "Teaching") return { ...item, ...greekTeachingItems[item.title] };
+  if (item.tag === "Paper" && greekPaperItems[item.title]) {
+    return { ...item, ...greekPaperItems[item.title] };
+  }
 
   const title = item.title
     .replace("Invited paper at ", "Προσκεκλημένη εργασία στο ")
@@ -101,7 +155,7 @@ export const NewsTimeline: React.FC<NewsTimelineProps> = ({ previewCount, locale
                     const localized = localizedItem(item, locale);
                     const tag =
                       locale === "el"
-                        ? { Career: "Καριέρα", Paper: "Δημοσίευση", Talk: "Ομιλία" }[item.tag ?? ""]
+                        ? { Career: "Καριέρα", Paper: "Δημοσίευση", Talk: "Ομιλία", Teaching: "Διδασκαλία" }[item.tag ?? ""]
                         : item.tag;
                     return (
                       <article className={styles.entry} key={`${item.date}-${item.title}`}>

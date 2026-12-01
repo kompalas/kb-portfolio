@@ -1,4 +1,5 @@
 import { ResearchIcon } from "@/components/ResearchIcon";
+import { ProjectSlideshowLink } from "@/components/about/ProjectSlideshowLink";
 import TableOfContents from "@/components/about/TableOfContents";
 import styles from "@/components/about/about.module.scss";
 import { about, baseURL, person, social } from "@/resources";
@@ -27,27 +28,40 @@ const greekExperience = [
     role: "Επιστημονικός Σύμβουλος - Έφεδρος Ανθυπολοχαγός",
     achievements: [
       "Μέλος της ομάδας του τμήματος Πληροφορικής του ΕΛΚΑΚ.",
-      "Γραμματειακή υποστήριξη του Διευθυντή Πληροφορικής (CIO).",
+      "Υποστήριξη του CIO της εταιρείας.",
       "Εκπλήρωση της υποχρεωτικής στρατιωτικής θητείας μέσω του σώματος Ειδικών Επιστημόνων.",
     ],
   },
   {
-    company: "Πανεπιστήμιο Πατρών, Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID)",
+    company: "Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID), Πανεπιστήμιο Πατρών",
     role: "Μεταδιδακτορικός Ερευνητής",
     achievements: [
-      "Επικεφαλής ομάδας στο έργο AutoPNN.",
-      "Ανάπτυξη αυτοματοποιημένου πλαισίου HW/SW για τον συνδυαστικό σχεδιασμό επιταχυντών edge AI και μοντέλων μηχανικής μάθησης εξαιρετικά αποδοτικών σε πόρους, για εύκαμπτα ηλεκτρονικά.",
-      "Εκπαίδευση νευρωνικών δικτύων με ενσωματωμένη διαφορίσιμη επιλογή χαρακτηριστικών και εκπαίδευση ανθεκτική σε διακυμάνσεις.",
+      <>
+        Επικεφαλής ομάδας στο έργο <span><strong>AutoPNN</strong>{" "}<ProjectSlideshowLink id="autopnn" name="AutoPNN" locale="el" />.</span>
+        <ul>
+          <li>Ανάπτυξη αυτοματοποιημένου πλαισίου υλικού/λογισμικού για συν-σχεδιασμό επιταχυντών edge AI και μοντέλων μηχανικής μάθησης με πολύ χαμηλές απαιτήσεις πόρων για εύκαμπτα ηλεκτρονικά.</li>
+          <li>Εκπαίδευση νευρωνικών δικτύων με ενσωματωμένη διαφορίσιμη επιλογή χαρακτηριστικών και ανθεκτικότητα σε διακυμάνσεις.</li>
+        </ul>
+      </>,
+      <>
+        Ερευνητικός συνεργάτης στο έργο <span><strong>NA³OS</strong>{" "}<ProjectSlideshowLink id="na3os" name="NA³OS" locale="el" />.</span>
+        <ul>
+          <li>TODO: [Περιέγραψε εδώ τον ρόλο και τη συνεισφορά σου στο NA³OS.]</li>
+        </ul>
+      </>,
       "Επίβλεψη αρκετών πτυχιακών και μεταπτυχιακών εργασιών.",
     ],
   },
   {
-    company: "Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT), Έδρα Ενσωματωμένων Συστημάτων",
+    company: "Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT)",
     role: "Ερευνητής Διδακτορικού Επιπέδου",
     achievements: [
-      "Στο MANNHEIM-CeCaS, συν-σχεδίαση επιταχυντή υλικού για εργασίες AI κοντά στους αισθητήρες και ανάπτυξη αλγορίθμου χρονοπρογραμματισμού μεταξύ server οχήματος και edge SoC.",
-      "Συνεισφορά στη μελέτη σκοπιμότητας σχεδιασμού αυτοκινητιστικού επιπέδου με συνεργάτες Bosch, Continental και Infineon.",
-      "Στο ACCROSS, διερεύνηση μειωμένων περιθωρίων ασφαλείας στον σχεδιασμό κυκλωμάτων και ανάπτυξη αφηρημένων μοντέλων προσεγγιστικής υπολογιστικής στη μηχανική μάθηση.",
+      <>
+        <span>Έργο <strong>MANNHEIM-CeCaS</strong>{" "}<ProjectSlideshowLink id="mannheim-cecas" name="MANNHEIM-CeCaS" locale="el" />: συν-σχεδιασμός επιταχυντή υλικού και μοντέλων όρασης, τμηματοποίησης και ανίχνευσης κοντά στους αισθητήρες· ανάπτυξη αλγορίθμου χρονοπρογραμματισμού μεταξύ κεντρικού server οχήματος και edge SoC· συνεισφορά στη μελέτη σκοπιμότητας σχεδιασμού αυτοκινητιστικού επιπέδου με Bosch, Continental και Infineon.</span>
+      </>,
+      <>
+        <span>Έργο <strong>ACCROSS</strong>{" "}<ProjectSlideshowLink id="accross" name="ACCROSS" locale="el" />: διερεύνηση μειωμένων περιθωρίων ασφαλείας στον σχεδιασμό κυκλωμάτων και ανάπτυξη αφηρημένων μοντέλων προσεγγιστικής υπολογιστικής στη μηχανική μάθηση.</span>
+      </>,
       "Επίβλεψη μεταπτυχιακών εργασιών και συνδιδασκαλία μαθημάτων IoT Lab, Embedded ML και Embedded Systems II.",
     ],
   },
@@ -55,9 +69,15 @@ const greekExperience = [
     company: "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
     role: "Ερευνητής",
     achievements: [
-      "SmartBeeing: ανάπτυξη αλγορίθμου επεξεργασίας ακουστικών σημάτων για ενσωματωμένους συνεπεξεργαστές.",
-      "ICE: εκπαίδευση νευρωνικών δικτύων για εφαρμογές επαυξημένης πραγματικότητας και ανάλυση προδιαγραφών.",
-      "SafeSchools: ανάπτυξη αλγορίθμων συλλογής και προεπεξεργασίας δεδομένων για συστήματα προστασίας από σεισμούς.",
+      <>
+        <span><strong>SMARTBEEing</strong>{" "}<ProjectSlideshowLink id="smartbeeing" name="SMARTBEEing" locale="el" />: ανάπτυξη αλγορίθμου DSP για ακουστικά σήματα σε ενσωματωμένους συνεπεξεργαστές.</span>
+      </>,
+      <>
+        <span><strong>ICE</strong>{" "}<ProjectSlideshowLink id="ice" name="ICE" locale="el" />: εκπαίδευση νευρωνικών δικτύων για εφαρμογές επαυξημένης πραγματικότητας και ανάλυση προδιαγραφών.</span>
+      </>,
+      <>
+        <span><strong>SafeSchools</strong>{" "}<ProjectSlideshowLink id="safeschools" name="SafeSchools" locale="el" />: ανάπτυξη αλγορίθμων DSP για συλλογή και προεπεξεργασία δεδομένων σε συστήματα προστασίας από σεισμούς.</span>
+      </>,
     ],
   },
   {
@@ -69,7 +89,7 @@ const greekExperience = [
     ],
   },
   {
-    company: "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης",
+    company: "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
     role: "Βοηθός Διδασκαλίας",
     achievements: [
       "Διόρθωση εργασιών προπτυχιακών φοιτητών.",
@@ -79,9 +99,86 @@ const greekExperience = [
 ];
 
 const greekStudies = [
-  "Διδακτορικό στην Πληροφορική/Μηχανική Η.Υ.",
-  "Μεταπτυχιακό στην Ηλεκτρονική και τις Τηλεπικοινωνίες",
-  "Πτυχίο στη Φυσική",
+  {
+    name: "Διδακτορικό στην Πληροφορική/Μηχανική Η.Υ.",
+    place: "Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT), Γερμανία",
+    timeframe: "Oct 2020 - Jul 2024",
+    description:
+      "Διατριβή: Cross-Layer Approximation Techniques for Synthesis and Optimization of Machine Learning Accelerators. Παράλληλη σύνδεση με το Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH).",
+  },
+  {
+    name: "Μεταπτυχιακό στην Ηλεκτρονική και τις Τηλεπικοινωνίες",
+    place: "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
+    timeframe: "Oct 2018 - Sep 2020",
+    description: (
+      <>
+        Εστίαση σε ενσωματωμένα συστήματα (FPGA, μικροελεγκτές, Raspberry Pi), ψηφιακό σχεδιασμό και δίκτυα αισθητήρων.<br />
+        Μεταπτυχιακή εργασία στην ανεπιτήρητη μηχανική μάθηση για εφαρμογές υγείας: "Fatigue Detection Using Deep Long Short-Term Memory Autoencoders".<br />
+        Βαθμός 9,95/10 - {" "}
+        <strong style={{ color: "var(--accent-on-background-weak)" }}>
+          ο υψηλότερος στην ιστορία του προγράμματος
+        </strong>
+      </>
+    ),
+  },
+  {
+    name: "Πτυχίο στη Φυσική",
+    place: "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
+    timeframe: "Oct 2013 - Jun 2018",
+    description: (
+      <>
+        Εστίαση στον αναλογικό και ψηφιακό σχεδιασμό.<br />
+        Πτυχιακή εργασία στην επιβλεπόμενη μηχανική μάθηση για εφαρμογές υγείας: "Implementation of Shallow Neural Network for ECG Analysis and Heartbeat Classification".<br />
+        Βαθμός 7,9/10.
+      </>
+    ),
+  },
+];
+
+const greekTeaching = [
+  {
+    activity: "Επιβλέπων Διδακτορικών",
+    place: "Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID), Πανεπιστήμιο Πατρών",
+    timeframe: "2024 - 2025",
+    description: "Επίβλεψη δύο υποψηφίων διδακτόρων:",
+    bullets: [
+      "Ενσωμάτωση ταξινόμησης μηχανικής μάθησης σε εκτυπωμένα και εύκαμπτα ηλεκτρονικά",
+      "Εκπαίδευση και συμπερασμός TinyML σε ενσωματωμένες πλατφόρμες εξαιρετικά περιορισμένων πόρων",
+    ],
+  },
+  {
+    activity: "Επιβλέπων Μεταπτυχιακών Εργασιών",
+    place: "Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID), Πανεπιστήμιο Πατρών",
+    timeframe: "2024 - 2025",
+    description:
+      "Επίβλεψη τριών μεταπτυχιακών εργασιών για συμπερασμό μηχανικής μάθησης με επίγνωση υλικού και περιορισμένων πόρων σε εκτυπωμένα και εύκαμπτα ηλεκτρονικά.",
+  },
+  {
+    activity: "Επιβλέπων Μεταπτυχιακής Εργασίας",
+    place: "Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT)",
+    timeframe: "Oct 2022 - May 2023",
+    bullets: [
+      "Εκπαίδευση με επίγνωση υλικού και κανονικοποίηση για αραίωση Transformers.",
+      'Τίτλος εργασίας: "Slimmable Neural Networks".',
+    ],
+  },
+  {
+    activity: "Διδασκαλία Προπτυχιακών και Μεταπτυχιακών Μαθημάτων",
+    place: "Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT)",
+    timeframe: "WS 2021 - SS 2024",
+    description: "Διδασκαλία μαθημάτων και σεμιναρίων σε προπτυχιακό και μεταπτυχιακό επίπεδο.",
+    bullets: [
+      "Internet-of-Things (IoT) Lab - Συνδιδασκαλία",
+      "Embedded Systems II - Συνδιδασκαλία διαλέξεων",
+      "Embedded ML Seminar - Επίβλεψη",
+    ],
+  },
+  {
+    activity: "Βοηθός Διδασκαλίας",
+    place: "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (AUTH)",
+    timeframe: "Feb 2014 - Jul 2014",
+    description: "Διόρθωση εργασιών προπτυχιακών φοιτητών και τεχνική υποστήριξη εξ αποστάσεως εξετάσεων.",
+  },
 ];
 
 const englishMonths: Record<string, number> = {
@@ -177,14 +274,14 @@ export default async function About() {
       display: about.studies.display,
     },
     {
-      id: about.technical.title,
-      title: text.technicalSkills,
-      display: about.technical.display,
-    },
-    {
       id: about.teaching.title,
       title: text.teaching,
       display: about.teaching.display,
+    },
+    {
+      id: about.technical.title,
+      title: text.technicalSkills,
+      display: about.technical.display,
     },
     {
       id: about.publications.title,
@@ -230,7 +327,7 @@ export default async function About() {
               {person.name}
             </Heading>
             <Text className={styles.profileRole} variant="body-default-m">
-              {isGreek ? "Μεταδιδακτορικός Ερευνητής σε Edge AI" : person.role}
+              {isGreek ? "Hardware Engineer & Μεταδιδακτορικός Ερευνητής σε Edge AI" : person.role}
             </Text>
             <Row gap="8" vertical="center" textVariant="body-default-s">
               <Icon onBackground="accent-weak" name="globe" />
@@ -293,16 +390,17 @@ export default async function About() {
               {isGreek ? (
                 <>
                   <p>
-                    Είμαι μεταδιδακτορικός ερευνητής στο Edge AI. Η έρευνά μου βρίσκεται στο σημείο
-                    συνάντησης της μηχανικής μάθησης με τη σχεδίαση υλικού: συν-σχεδιάζω μοντέλα και
+                    Είμαι hardware engineer και μεταδιδακτορικός ερευνητής στο Edge AI, με υπόβαθρο στη Φυσική.
+                    Η έρευνά μου βρίσκεται στο σημείο όπου
+                    η μηχανική μάθηση και η σχεδίαση υλικού συναντιούνται: συν-σχεδιάζω μοντέλα και
                     επιταχυντές ώστε να λειτουργούν με αυστηρούς περιορισμούς ισχύος, επιφάνειας και
                     μνήμης.
                   </p>
                   <p>
-                    Ολοκλήρωσα το διδακτορικό μου στην Πληροφορική στο KIT το 2024, με διατριβή στις
+                    Ολοκλήρωσα το διδακτορικό μου στην Πληροφορική & Computer Engineering στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT) το 2024, με διατριβή στις
                     τεχνικές διαστρωματικής προσέγγισης για τη σύνθεση και βελτιστοποίηση επιταχυντών
-                    μηχανικής μάθησης. Στη συνέχεια ηγήθηκα του έργου AutoPNN στο Πανεπιστήμιο Πατρών,
-                    για τον αυτοματοποιημένο σχεδιασμό edge AI σε εύκαμπτα ηλεκτρονικά.
+                    μηχανικής μάθησης. Στη συνέχεια ηγήθηκα του έργου AutoPNN στο Τμήμα Μηχανικών Η/Υ & Πληροφορικής (CEID), Πανεπιστήμιο Πατρών,
+                    για τον αυτοματοποιημένο σχεδιασμό edge AI σε εύκαμπτα και φορητά ηλεκτρονικά.
                   </p>
                 </>
               ) : about.intro.description}
@@ -322,16 +420,16 @@ export default async function About() {
                       const localized = isGreek ? greekExperience[index] : experience;
                       return (
                         <>
-                    <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
-                      <Text id={`experience-${index}`} variant="heading-strong-l">
-                        {localized.company}
+                    <Row fillWidth horizontal="between" vertical="center" marginBottom="4">
+                      <Text id={`experience-${index}`} variant="heading-strong-m">
+                        {localized.role}
                       </Text>
                       <Text variant="heading-default-xs" onBackground="neutral-weak">
                         {formatAboutDate(experience.timeframe, locale)}
                       </Text>
                     </Row>
-                    <Text variant="body-default-s" onBackground="neutral-weak" marginBottom="m">
-                      {localized.role}
+                    <Text variant="body-strong-m" onBackground="neutral-strong" marginBottom="m">
+                      {localized.company}
                     </Text>
                     <Column as="ul" gap="16">
                       {experience.achievements.map(
@@ -380,24 +478,24 @@ export default async function About() {
             <>
               <SectionHeading id={about.studies.title} title={text.studies} icon="🎓" />
               <Column fillWidth gap="l" marginBottom="40">
-                {about.studies.institutions.map((institution, index) => (
-                  <Column
-                    key={`${institution.name}-${index}`}
-                    fillWidth
-                    gap="4"
-                  >
-                    <Text id={`study-${index}`} variant="heading-strong-l">
-                      {isGreek ? greekStudies[index] : institution.name}
-                    </Text>
-                    <Text variant="heading-default-xs" onBackground="neutral-weak">
-                      {isGreek
-                        ? [
-                            "Έδρα Ενσωματωμένων Συστημάτων, Τμήμα Πληροφορικής, KIT. Οκτώβριος 2020 - Ιούλιος 2024. Διατριβή: Cross-Layer Approximation Techniques for Synthesis and Optimization of Machine Learning Accelerators. Σε συνεργασία με το Τμήμα Φυσικής του AUTH.",
-                            "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης. Οκτώβριος 2018 - Σεπτέμβριος 2020. Βαθμός 9.95/10, ο υψηλότερος καταγεγραμμένος.",
-                            "Τμήμα Φυσικής, Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης. Οκτώβριος 2013 - Ιούνιος 2018. Βαθμός 7.9/10.",
-                          ][index]
-                        : institution.description}
-                    </Text>
+                {about.studies.institutions.map((institution, index) => {
+                  const localized = isGreek ? greekStudies[index] : institution;
+                  return (
+                    <Column key={`${institution.name}-${index}`} fillWidth gap="4">
+                      <Row fillWidth horizontal="between" vertical="center">
+                        <Text id={`study-${index}`} variant="heading-strong-m">
+                          {localized.name}
+                        </Text>
+                        <Text variant="body-default-s" onBackground="neutral-weak">
+                          {formatAboutDate(localized.timeframe, locale)}
+                        </Text>
+                      </Row>
+                      <Text variant="body-strong-s" onBackground="neutral-strong">
+                        {localized.place}
+                      </Text>
+                      <Text variant="body-default-m" onBackground="neutral-weak">
+                        {localized.description}
+                      </Text>
                     {index === 0 && (
                       <a
                         href={`https://freader.ekt.gr/eadd/index.php?doc=57080&lang=${isGreek ? "el" : "en"}`}
@@ -414,10 +512,49 @@ export default async function About() {
                         {isGreek ? "Προβολή διδακτορικής διατριβής" : "View PhD thesis"}
                       </a>
                     )}
-                  </Column>
-                ))}
+                    </Column>
+                  );
+                })}
               </Column>
             </>
+          )}
+
+          {about.teaching.display && (
+            <Column fillWidth marginBottom="xl">
+              <SectionHeading id={about.teaching.title} title={text.teaching} icon="🎓" />
+              <Column fillWidth gap="m">
+                {about.teaching.items.map((item, index) => {
+                  const localized = isGreek ? greekTeaching[index] : item;
+                  return (
+                    <Column key={`${item.activity}-${index}`} fillWidth gap="4">
+                      <Row fillWidth horizontal="between" vertical="center" gap="m">
+                        <Text variant="heading-strong-m">{localized.activity}</Text>
+                        <Text variant="body-default-s" onBackground="neutral-weak">
+                          {formatAboutDate(localized.timeframe, locale)}
+                        </Text>
+                      </Row>
+                      <Text variant="body-strong-s" onBackground="neutral-strong">
+                        {localized.place}
+                      </Text>
+                      {localized.description && (
+                        <Text variant="body-default-m" onBackground="neutral-weak">
+                          {localized.description}
+                        </Text>
+                      )}
+                      {localized.bullets && localized.bullets.length > 0 && (
+                        <Column as="ul" gap="8">
+                          {localized.bullets.map((bullet) => (
+                            <Text as="li" variant="body-default-m" onBackground="neutral-weak" key={bullet}>
+                              {bullet}
+                            </Text>
+                          ))}
+                        </Column>
+                      )}
+                    </Column>
+                  );
+                })}
+              </Column>
+            </Column>
           )}
 
           {about.technical.display && (
@@ -425,11 +562,7 @@ export default async function About() {
               <SectionHeading id={about.technical.title} title={text.technicalSkills} icon="⚙️" />
               <Column fillWidth gap="l" marginBottom="xl">
                 {about.technical.skills.map((skill, index) => (
-                  <Column
-                    key={`${skill}-${index}`}
-                    fillWidth
-                    gap="4"
-                  >
+                  <Column key={`${skill}-${index}`} fillWidth gap="4">
                     <Text id={`skill-${index}`} variant="heading-strong-l">
                       {isGreek
                         ? [
@@ -480,41 +613,6 @@ export default async function About() {
             </>
           )}
 
-          {about.teaching.display && (
-            <Column fillWidth marginBottom="xl">
-              <SectionHeading id={about.teaching.title} title={text.teaching} icon="🎓" />
-              <Column fillWidth gap="m">
-                {about.teaching.items.map((item, index) => (
-                  <Column
-                    key={item.activity}
-                    fillWidth
-                    gap="4"
-                  >
-                    <Row fillWidth horizontal="between" vertical="center">
-                      <Text variant="body-strong-m">
-                        {isGreek
-                          ? index === 0
-                            ? "Συνδιδασκαλία προπτυχιακών και μεταπτυχιακών μαθημάτων (IoT Lab, Embedded ML, Embedded Systems II)"
-                            : "Επίβλεψη πτυχιακών και μεταπτυχιακών εργασιών"
-                          : item.activity}
-                      </Text>
-                      <Text variant="body-default-s" onBackground="neutral-weak">
-                        {formatAboutDate(item.timeframe, locale)}
-                      </Text>
-                    </Row>
-                    <Text variant="body-default-s" onBackground="neutral-weak">
-                      {isGreek
-                        ? index === 0
-                          ? "Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT)"
-                          : "KIT και Πανεπιστήμιο Πατρών"
-                        : item.context}
-                    </Text>
-                  </Column>
-                ))}
-              </Column>
-            </Column>
-          )}
-
           {about.publications.display && (
             <Column fillWidth marginBottom="xl">
               <SectionHeading
@@ -548,10 +646,9 @@ export default async function About() {
                         <Text as="span" weight="strong" onBackground="brand-medium">
                           [{groupIndex === 0 ? "J" : "C"}{publicationIndex + 1}]
                         </Text>{" "}
-                        {publication.authors} ({formatAboutDate(publication.date, locale)}). "
-                        {publication.title}."{" "}
+                        {publication.authors}. "{publication.title}."{" "}
                         <Text as="span" onBackground="neutral-weak">
-                          {publication.venue}.
+                          {publication.venue}, {formatAboutDate(publication.date, locale)}.
                         </Text>{" "}
                         <SmartLink href={`https://doi.org/${publication.doi}`}>
                           DOI
@@ -639,7 +736,7 @@ export default async function About() {
                         ? {
                             "C2 - Full professional proficiency": "C2 - Πλήρης επαγγελματική επάρκεια",
                             "B2 - Upper-intermediate proficiency": "B2 - Μέσο προς προχωρημένο επίπεδο",
-                            "Basic - Basic knowledge": "Βασικό - Βασικές γνώσεις",
+                            "Basic knowledge & communication": "Βασικές γνώσεις & επικοινωνία",
                             "Native - Mother tongue": "Μητρική γλώσσα",
                           }[language.proficiency]
                         : language.proficiency}

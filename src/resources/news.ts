@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    date: "2027-01",
+    title: '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" published at ASP-DAC 2027',
+    text: "Conference paper published at the 32nd Asia and South Pacific Design Automation Conference (ASP-DAC).",
+    link: "https://doi.org/10.1145/3840404.3860926",
+    tag: "Paper",
+  },
+  {
     date: "2026-07",
     title: "Started as Scientific Advisor at the Hellenic Center for Defence Innovation (HCDI/ELKAK), Athens",
     text: "Joined the HCDI/ELKAK IT department in Athens.",
@@ -57,8 +64,8 @@ export const news: NewsItem[] = [
   },
   {
     date: "2025-10",
-    title: "Completed my post-doc at the University of Patras (CEID)",
-    text: "Thank you to my colleagues and students at CEID for the research and collaboration.",
+    title: "Completed my post-doc at the Computer Engineering & Informatics Department (CEID), University of Patras",
+    text: "Thank you to my colleagues and students at the University of Patras for the research and collaboration!",
     tag: "Career",
   },
   {
@@ -91,8 +98,8 @@ export const news: NewsItem[] = [
   },
   {
     date: "2025-05",
-    title: '"Holistic Bespoke Approximation for Printed ML Classifiers" presented at IEEE European Test Symposium',
-    text: "Presented at ETS in Tallinn, Estonia.",
+    title: 'Presented "Holistic Bespoke Approximation for Printed ML Classifiers" at IEEE European Test Symposium',
+    text: "Attended ETS in Tallinn, Estonia as an author of the paper.",
     tag: "Talk",
   },
   {
@@ -132,8 +139,8 @@ export const news: NewsItem[] = [
   },
   {
     date: "2024-07",
-    title: "Started as a post-doctoral researcher at the University of Patras (CEID)",
-    text: "Joined CEID to lead the AutoPNN project.",
+    title: "Started as a post-doctoral researcher at the Computer Engineering & Informatics Department (CEID), University of Patras",
+    text: "Joined the University of Patras to lead the AutoPNN project, immediately after completing my PhD studies.",
     tag: "Career",
   },
   {
@@ -145,8 +152,8 @@ export const news: NewsItem[] = [
   },
   {
     date: "2024-06",
-    title: "Completed my doctoral research at Karlsruhe Institute of Technology (KIT)",
-    text: "Thank you to my colleagues and collaborators at KIT for the years of research and support.",
+    title: "Completed my PhD at KIT-CES jointly with the Physics Department, AUTH",
+    text: "Thank you to my colleagues and collaborators at KIT-CES for the years of research and support!",
     tag: "Career",
   },
   {
@@ -164,6 +171,25 @@ export const news: NewsItem[] = [
     tag: "Paper",
   },
   {
+    date: "2023-09",
+    title: '"Differentiable Slimming for Memory-Efficient Transformers" presented at Embedded Systems Week (ESWeek)',
+    text: "Conference talk in Hamburg, Germany.",
+    link: "https://doi.org/10.1109/LES.2023.3299638",
+    tag: "Talk",
+  },
+  {
+    date: "2023-12",
+    title: '"Diverse DNN Compression for Edge AI Accelerators" presented at Smart-Plant IEEE Seasonal School',
+    text: "Invited talk in Thessaloniki, Greece.",
+    tag: "Talk",
+  },
+  {
+    date: "2023-05",
+    title: 'Supervised Master\'s thesis "Slimmable Neural Networks" completed at KIT-CES',
+    text: "Completed thesis supervision at the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT).",
+    tag: "Teaching",
+  },
+  {
     date: "2022-06",
     title: '"Variability-aware approximate circuit synthesis via genetic optimization" published in IEEE TCAS-I',
     text: "Journal article, June 2022.",
@@ -178,9 +204,16 @@ export const news: NewsItem[] = [
     tag: "Paper",
   },
   {
+    date: "2022-04",
+    title: '"Approximate Decision Trees for ML Classification on Tiny Printed Circuits" presented at the 23rd ISQED',
+    text: "Conference talk in San Francisco, USA (online).",
+    link: "https://doi.org/10.1109/ISQED54688.2022.9806213",
+    tag: "Talk",
+  },
+  {
     date: "2021-10",
-    title: "Started doctoral research at Karlsruhe Institute of Technology (KIT)",
-    text: "Joined KIT a year after beginning my PhD at Aristotle University of Thessaloniki.",
+    title: "Officially joined the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT) as a doctoral candidate & research associate",
+    text: "Joined the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT) to continue my PhD jointly with the Physics Department, Aristotle University of Thessaloniki (AUTH).",
     tag: "Career",
   },
   {
@@ -198,9 +231,29 @@ export const news: NewsItem[] = [
     tag: "Paper",
   },
   {
+    date: "2021-07",
+    title: '"Fatigue Detection Using Deep Long Short-Term Memory Autoencoders" presented at MOCAST 2021',
+    text: "Conference talk in Thessaloniki, Greece.",
+    link: "https://doi.org/10.1109/MOCAST52088.2021.9493378",
+    tag: "Talk",
+  },
+  {
     date: "2020-10",
-    title: "Started my PhD at Aristotle University of Thessaloniki (AUTH)",
-    text: "Began doctoral studies in Informatics/Computer Engineering, jointly affiliated with KIT.",
+    title: "Started my PhD at the Physics Department, Aristotle University of Thessaloniki (AUTH)",
+    text: "Began doctoral studies in Informatics/Computer Engineering, jointly affiliated with the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT).",
     tag: "Career",
   },
+  // {
+  //   date: "2019-05",
+  //   title: '"ECG Analysis and Heartbeat Classification Based on Shallow Neural Networks" presented at MOCAST 2019',
+  //   text: "Conference talk in Thessaloniki, Greece.",
+  //   link: "https://doi.org/10.1109/MOCAST.2019.8742072",
+  //   tag: "Talk",
+  // },
+  // {
+  //   date: "2018-04",
+  //   title: '"Implementation of Shallow NNs for ECG Analysis and Heartbeat Classification" presented at the 2nd Conference for Undergraduate Research in Physics (SPEF)',
+  //   text: "Invited talk in Thessaloniki, Greece.",
+  //   tag: "Talk",
+  // },
 ];

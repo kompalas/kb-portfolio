@@ -16,6 +16,9 @@
 # production
 /build
 
+# source papers and proposals
+/public/**/*.pdf
+
 # misc
 .DS_Store
 *.pem

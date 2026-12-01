@@ -73,7 +73,7 @@ export default async function Home() {
           variant="display-strong-l"
         >
           {locale === "el"
-            ? "Μεταδιδακτορικός ερευνητής στο Edge AI"
+            ? "Hardware Engineer & Μεταδιδακτορικός Ερευνητής στο Edge AI"
             : home.headline}
         </Heading>
         <Text
@@ -83,7 +83,7 @@ export default async function Home() {
           variant="heading-default-l"
         >
           {locale === "el"
-            ? "Γεια! Είμαι ο Κωνσταντίνος, μεταδιδακτορικός ερευνητής, με ειδίκευση στο Edge AI. Συν-σχεδιάζω μοντέλα AI και τους επεξεργαστές που τα εκτελεί, με έμφαση σε επιταχυντές AI περιορισμένων πόρων, ενσωματωμένα συστήματα και φορητές πλατφόρμες."
+            ? "Γεια! Είμαι ο Κωνσταντίνος, hardware engineer και μεταδιδακτορικός ερευνητής, με ειδίκευση στο Edge AI. Συν-σχεδιάζω μοντέλα AI και τους επεξεργαστές που τα εκτελεί, με έμφαση σε επιταχυντές AI περιορισμένων πόρων, ενσωματωμένα συστήματα και φορητές πλατφόρμες."
             : home.subline}
         </Text>
         <div className={styles.actionsReveal}>

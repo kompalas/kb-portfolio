@@ -172,8 +172,10 @@ export interface About extends BasePageConfig {
     title: string;
     items: Array<{
       activity: string;
-      context: string;
+      place: string;
       timeframe: string;
+      description?: string;
+      bullets?: string[];
     }>;
   };
   /** Studies/education section */
@@ -184,8 +186,12 @@ export interface About extends BasePageConfig {
     title: string;
     /** List of institutions attended */
     institutions: Array<{
-      /** Institution name */
+      /** Degree or study title */
       name: string;
+      /** Institution and department */
+      place: string;
+      /** Study period */
+      timeframe: string;
       /** Description of studies */
       description: React.ReactNode;
     }>;
