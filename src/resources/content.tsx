@@ -1,5 +1,6 @@
 import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/types";
 import { ProjectSlideshowLink } from "@/components/about/ProjectSlideshowLink";
+import { TeachingSectionLink } from "@/components/about/TeachingSectionLink";
 
 const person: Person = {
   firstName: "Konstantinos",
@@ -151,10 +152,12 @@ const about: About = {
                 <ProjectSlideshowLink id="na3os" name="NA³OS" locale="en" />:
               </span>
               <ul>
-                <li>Investigated efficient TinyML inference on FPGA SoCs and embedded RISCV co-processors: matric decomposition, power-of-two accelerator design, regularized hardware-aware TinyML training.</li>
+                <li>Investigated efficient TinyML inference on FPGA SoCs and embedded RISC-V co-processors: matrix decomposition, power-of-two accelerator design, regularized hardware-aware TinyML training.</li>
               </ul>
             </>,
-            <>Supervised several Bachelor and Master theses.</>,
+            <span key="patras-thesis-supervision">
+              Supervised several Bachelor and Master theses<TeachingSectionLink locale="en" />
+            </span>,
           ],
           images: [],
         },
@@ -179,10 +182,9 @@ const about: About = {
                 abstract models of approximate computing in ML.
               </span>
             </>,
-            <>
-              Supervised Master theses and co-instructed Bachelor and Master courses (IoT Lab,
-              Embedded ML, Embedded Systems II).
-            </>,
+            <span key="kit-teaching-supervision">
+              Supervised Master theses and co-instructed Bachelor and Master courses<TeachingSectionLink locale="en" />
+            </span>,
           ],
           images: [],
         },
@@ -241,7 +243,7 @@ const about: About = {
       {
         activity: "PhD Supervisor",
         place: "Computer Engineering & Informatics Department (CEID), University of Patras",
-        timeframe: "2024 - 2025",
+        timeframe: "Jul 2024 - Oct 2025",
         description: "Supervised two PhD candidates:",
         bullets: [
           "Embedding machine learning classification on printed & flexible electronics",
@@ -251,7 +253,7 @@ const about: About = {
       {
         activity: "Master Thesis Supervisor",
         place: "Computer Engineering & Informatics Department (CEID), University of Patras",
-        timeframe: "2024 - 2025",
+        timeframe: "Jan 2025 - Oct 2025",
         description:
           "Supervised three Master's theses on hardware-aware resource-constrained ML inference on printed & flexible electronics",
       },
@@ -267,7 +269,7 @@ const about: About = {
       {
         activity: "Instructor of Bachelor and Master Courses",
         place: "Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT)",
-        timeframe: "WS 2021 - SS 2024",
+        timeframe: "Oct 2021 - Jun 2024",
         description: "Courses and seminars taught at Bachelor and Master levels.",
         bullets: [
           "Internet-of-Things (IoT) Lab - Co-instructor",

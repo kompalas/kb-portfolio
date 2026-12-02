@@ -1,5 +1,6 @@
 import { ResearchIcon } from "@/components/ResearchIcon";
 import { ProjectSlideshowLink } from "@/components/about/ProjectSlideshowLink";
+import { TeachingSectionLink } from "@/components/about/TeachingSectionLink";
 import TableOfContents from "@/components/about/TableOfContents";
 import styles from "@/components/about/about.module.scss";
 import { about, baseURL, person, social } from "@/resources";
@@ -46,10 +47,12 @@ const greekExperience = [
       <>
         Ερευνητικός συνεργάτης στο έργο <span><strong>NA³OS</strong>{" "}<ProjectSlideshowLink id="na3os" name="NA³OS" locale="el" />.</span>
         <ul>
-          <li>TODO: [Περιέγραψε εδώ τον ρόλο και τη συνεισφορά σου στο NA³OS.]</li>
+          <li>Διερεύνηση αποδοτικού συμπερασμού TinyML σε FPGA SoC και ενσωματωμένους συνεπεξεργαστές RISC-V: διάσπαση πινάκων, σχεδιασμός επιταχυντών με δυνάμεις του δύο και κανονικοποιημένη εκπαίδευση TinyML με επίγνωση υλικού.</li>
         </ul>
       </>,
-      "Επίβλεψη αρκετών πτυχιακών και μεταπτυχιακών εργασιών.",
+      <span key="patras-thesis-supervision">
+        Επίβλεψη αρκετών πτυχιακών και μεταπτυχιακών εργασιών<TeachingSectionLink locale="el" />
+      </span>,
     ],
   },
   {
@@ -62,7 +65,9 @@ const greekExperience = [
       <>
         <span>Έργο <strong>ACCROSS</strong>{" "}<ProjectSlideshowLink id="accross" name="ACCROSS" locale="el" />: διερεύνηση μειωμένων περιθωρίων ασφαλείας στον σχεδιασμό κυκλωμάτων και ανάπτυξη αφηρημένων μοντέλων προσεγγιστικής υπολογιστικής στη μηχανική μάθηση.</span>
       </>,
-      "Επίβλεψη μεταπτυχιακών εργασιών και συνδιδασκαλία μαθημάτων IoT Lab, Embedded ML και Embedded Systems II.",
+      <span key="kit-teaching-supervision">
+        Επίβλεψη μεταπτυχιακών εργασιών και συνδιδασκαλία μαθημάτων<TeachingSectionLink locale="el" />
+      </span>,
     ],
   },
   {

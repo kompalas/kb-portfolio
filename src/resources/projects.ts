@@ -136,9 +136,9 @@ export const projects: Project[] = [
     descriptionEl:
       "Τα σύγχρονα οχήματα κατανέμουν τις λειτουργίες τους σε πολλές ηλεκτρονικές μονάδες ελέγχου, γεγονός που αυξάνει την πολυπλοκότητα της ολοκλήρωσης και του λογισμικού. Το MANNHEIM-CeCaS ανέπτυξε μια τυποποιημένη, αρθρωτή πλατφόρμα κεντρικού υπολογιστή οχήματος, ενσωματωμένη σε ζωνική αρχιτεκτονική και σχεδιασμένη για τις απαιτήσεις ασφάλειας και αξιοπιστίας της αυτοματοποιημένης οδήγησης. Στην κοινοπραξία των 28 εταίρων, η Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT) εστίασε σε μοντέλα τεχνητής νοημοσύνης, επιταχυντές και κατανομή εργασιών μεταξύ κεντρικού και περιφερειακού υπολογισμού.",
     details:
-      "Running from December 2022 to November 2025, the project brought together 28 partners to develop a high-performance computing platform for highly automated, connected vehicles. The proposed transition from domain-based control to a zonal, redundant and highly available architecture combines central computing with capable zonal nodes, hardware/software co-design and heterogeneous, energy-efficient compute structures. My team developed sensor-side computer-vision, segmentation and detection models, explored their hardware acceleration, and worked on scheduling inference across a central vehicle server and an edge SoC.",
+      "Running from December 2022 to November 2025, the project brought together 28 partners to develop a high-performance computing platform for highly automated, connected vehicles. The proposed transition from domain-based control to a zonal, redundant and highly available architecture combines central computing with capable zonal nodes, hardware/software co-design and heterogeneous, energy-efficient compute structures. These elements support sensor-side AI and the distribution of inference workloads across central and edge compute.",
     detailsEl:
-      "Από τον Δεκέμβριο του 2022 έως τον Νοέμβριο του 2025, το έργο ένωσε 28 εταίρους για την ανάπτυξη πλατφόρμας υπολογισμού υψηλών επιδόσεων για συνδεδεμένα και highly automated οχήματα. Η προτεινόμενη μετάβαση από την αρχιτεκτονική ανά τομέα σε ζωνική, πλεονάζουσα αρχιτεκτονική υψηλής διαθεσιμότητας συνδυάζει κεντρικό υπολογισμό με ισχυρούς ζωνικούς κόμβους, συν-σχεδιασμό υλικού/λογισμικού και ετερογενείς δομές υπολογισμού χαμηλής κατανάλωσης. Η ομάδα μου ανέπτυξε μοντέλα υπολογιστικής όρασης, τμηματοποίησης και ανίχνευσης κοντά στους αισθητήρες, διερεύνησε την επιτάχυνσή τους στο υλικό και εργάστηκε στον χρονοπρογραμματισμό συμπερασμού μεταξύ κεντρικού server οχήματος και edge SoC.",
+      "Από τον Δεκέμβριο του 2022 έως τον Νοέμβριο του 2025, το έργο ένωσε 28 εταίρους για την ανάπτυξη πλατφόρμας υπολογισμού υψηλών επιδόσεων για συνδεδεμένα και highly automated οχήματα. Η προτεινόμενη μετάβαση από την αρχιτεκτονική ανά τομέα σε ζωνική, πλεονάζουσα αρχιτεκτονική υψηλής διαθεσιμότητας συνδυάζει κεντρικό υπολογισμό με ισχυρούς ζωνικούς κόμβους, συν-σχεδιασμό υλικού/λογισμικού και ετερογενείς δομές υπολογισμού χαμηλής κατανάλωσης. Τα στοιχεία αυτά υποστηρίζουν την τεχνητή νοημοσύνη κοντά στους αισθητήρες και την κατανομή φόρτων συμπερασμού μεταξύ κεντρικού και περιφερειακού υπολογισμού.",
     detailsContent: {
       en: [
         {
@@ -161,7 +161,7 @@ export const projects: Project[] = [
         },
         {
           type: "paragraph",
-          text: "At the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT), my work focused on sensor-side vision, segmentation and detection models, accelerator co-design and scheduling multi-model inference between a central vehicle server and an edge SoC. These tasks connect local, latency-sensitive processing with the wider vehicle compute platform.",
+          text: "Sensor-side vision, segmentation and detection models, accelerator co-design and multi-model inference scheduling connect local, latency-sensitive processing with the wider vehicle compute platform.",
         },
       ],
       el: [
@@ -185,7 +185,7 @@ export const projects: Project[] = [
         },
         {
           type: "paragraph",
-          text: "Στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT), η εργασία μου εστίασε σε μοντέλα όρασης, τμηματοποίησης και ανίχνευσης κοντά στους αισθητήρες, στον συν-σχεδιασμό επιταχυντών και στον χρονοπρογραμματισμό συμπερασμού πολλών μοντέλων μεταξύ κεντρικού server οχήματος και edge SoC. Οι εργασίες αυτές συνδέουν την τοπική επεξεργασία χαμηλής καθυστέρησης με την ευρύτερη υπολογιστική πλατφόρμα του οχήματος.",
+          text: "Τα μοντέλα όρασης, τμηματοποίησης και ανίχνευσης κοντά στους αισθητήρες, ο συν-σχεδιασμός επιταχυντών και ο χρονοπρογραμματισμός συμπερασμού πολλών μοντέλων συνδέουν την τοπική επεξεργασία χαμηλής καθυστέρησης με την ευρύτερη υπολογιστική πλατφόρμα του οχήματος.",
         },
       ],
     },
@@ -202,16 +202,16 @@ export const projects: Project[] = [
     periodEl: "Μάιος 2024 - Οκτ 2025",
     role: "Research Associate",
     roleEl: "Ερευνητικός Συνεργάτης",
-    link: "https://ces.itec.kit.edu/",
+    link: "https://www.cs12.tf.fau.eu/research/projects/na3os/",
     image: "/images/projects/naos/logo.png",
     description:
       "NA³OS explores joint neural-network and accelerator-architecture search for DNN inference on lightweight FPGAs. It combines pruning and quantization with approximate hardware and memory choices to find resource-efficient model–accelerator pairs while accounting for accuracy, energy, latency and robustness.",
     descriptionEl:
       "Το NA³OS διερευνά την από κοινού αναζήτηση νευρωνικών δικτύων και αρχιτεκτονικών επιταχυντών για συμπερασμό DNN σε ελαφριές FPGA. Συνδυάζει αραίωση και κβαντοποίηση με επιλογές προσεγγιστικού υλικού και μνήμης, αναζητώντας αποδοτικά ζεύγη μοντέλου–επιταχυντή με κριτήρια την ακρίβεια, την ενέργεια, την καθυστέρηση και την ανθεκτικότητα.",
     roleDescription:
-      "I contributed to the NA³OS research programme as a research associate at the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT). The project proposal focuses on co-searching neural models and approximate FPGA accelerator architectures for TinyML inference.",
+      "As a research associate at the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT), I investigated efficient TinyML inference on FPGA SoCs and embedded RISC-V co-processors, including matrix decomposition, power-of-two accelerator design and regularized hardware-aware TinyML training.",
     roleDescriptionEl:
-      "Συνέβαλα στο ερευνητικό πρόγραμμα NA³OS ως ερευνητικός συνεργάτης στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT). Η πρόταση του έργου εστιάζει στην από κοινού αναζήτηση νευρωνικών μοντέλων και προσεγγιστικών αρχιτεκτονικών επιταχυντών FPGA για συμπερασμό TinyML.",
+      "Ως ερευνητικός συνεργάτης στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT), διερεύνησα αποδοτικό συμπερασμό TinyML σε FPGA SoC και ενσωματωμένους συνεπεξεργαστές RISC-V, συμπεριλαμβανομένης της διάσπασης πινάκων, του σχεδιασμού επιταχυντών με δυνάμεις του δύο και της κανονικοποιημένης εκπαίδευσης TinyML με επίγνωση υλικού.",
     details:
       "The NA³OS proposal targets low-power DNN inference on lightweight FPGA devices through a co-search of the model and the accelerator that executes it. Instead of optimizing a neural network for fixed hardware, the search explores model structure and hardware configuration together, including approximation choices that affect both resource use and inference quality.",
     detailsEl:
@@ -233,7 +233,7 @@ export const projects: Project[] = [
         },
         {
           type: "paragraph",
-          text: "A further work area studies the trade-off between energy reduction and robustness. The proposal considers how approximate computation and reduced memory voltage may introduce bit errors, how those errors affect different parts of a DNN, and how robustness-aware training and evaluation can help retain an accuracy target. I worked on the project as a research associate from May 2024 to October 2025.",
+          text: "A further work area studies the trade-off between energy reduction and robustness. The proposal considers how approximate computation and reduced memory voltage may introduce bit errors, how those errors affect different parts of a DNN, and how robustness-aware training and evaluation can help retain an accuracy target.",
         },
       ],
       el: [
@@ -252,7 +252,7 @@ export const projects: Project[] = [
         },
         {
           type: "paragraph",
-          text: "Ένας ακόμη τομέας εργασίας μελετά τον συμβιβασμό μεταξύ μείωσης ενέργειας και ανθεκτικότητας. Η πρόταση εξετάζει πώς η προσεγγιστική εκτέλεση και η μείωση της τάσης μνήμης μπορεί να προκαλέσουν σφάλματα bit, πώς αυτά επηρεάζουν διαφορετικά τμήματα ενός DNN και πώς η εκπαίδευση και αξιολόγηση με επίγνωση ανθεκτικότητας μπορούν να διατηρήσουν τον στόχο ακρίβειας. Εργάστηκα στο έργο ως ερευνητικός συνεργάτης από τον Μάιο του 2024 έως τον Οκτώβριο του 2025.",
+          text: "Ένας ακόμη τομέας εργασίας μελετά τον συμβιβασμό μεταξύ μείωσης ενέργειας και ανθεκτικότητας. Η πρόταση εξετάζει πώς η προσεγγιστική εκτέλεση και η μείωση της τάσης μνήμης μπορεί να προκαλέσουν σφάλματα bit, πώς αυτά επηρεάζουν διαφορετικά τμήματα ενός DNN και πώς η εκπαίδευση και αξιολόγηση με επίγνωση ανθεκτικότητας μπορούν να διατηρήσουν τον στόχο ακρίβειας.",
         },
       ],
     },
@@ -299,7 +299,7 @@ export const projects: Project[] = [
     descriptionEl:
       "Τα τσιπ σχεδιάζονται με σημαντικά περιθώρια ασφάλειας ώστε να λειτουργούν στις χειρότερες περιπτώσεις και συνθήκες, και αυτά τα περιθώρια αυξάνουν την ενέργεια και μειώνουν την απόδοση. Το project ACCROSS μελετά την προσεγγιστική υπολογιστική σε όλα τα επίπεδα του υπολογιστικού συστήματος, από το επίπεδο εφαρμογών μέχρι το επίπεδο πύλης, συμπεριλαμβανομένων των μειωμένων περιθωρίων σχεδιασμού και των μεθόδων μέτρησης του αντίστοιχου σφάλματος.",
     details:
-      "The DFG-funded ACCROSS collaboration studied approximation across the system stack, from application and algorithm analysis to software, architecture and circuits. It developed methods to identify approximation opportunities, combine techniques across layers, quantify efficiency and error, and monitor result quality at runtime. My work focused on reduced timing margins under circuit aging and process variation, and on abstract models for integrating approximation into machine-learning applications and hardware.",
+      "The DFG-funded ACCROSS collaboration studied approximation across the system stack, from application and algorithm analysis to software, architecture and circuits. It developed methods to identify approximation opportunities, combine techniques across layers, quantify efficiency and error, and monitor result quality at runtime. It also examined reduced timing margins under circuit aging and process variation, and abstract models for integrating approximation into machine-learning applications and hardware.",
     detailsEl:
       "Η συνεργασία που χρηματοδοτήθηκε από το DFG μελέτησε την προσεγγιστική υπολογιστική από τα μοντέλα εφαρμογών και συστημάτων έως τον σχεδιασμό κυκλωμάτων. Διερεύνησε πώς τα μειωμένα περιθώρια χρονισμού, η παρακολούθηση κατά την εκτέλεση και τα διαστρωματικά μοντέλα σφάλματος μπορούν να βελτιώσουν την αποδοτικότητα, διατηρώντας την ποιότητα της εφαρμογής σε αποδεκτά επίπεδα.",
     citation: {
@@ -331,7 +331,7 @@ export const projects: Project[] = [
         },
         {
           type: "paragraph",
-          text: "My contribution at the Chair for Embedded Systems (CES), Informatics Department, Karlsruhe Institute of Technology (KIT) focused on circuit-level approximation under aging and process-induced variability. I investigated reduced timing margins in gate-level circuits used by machine learning, including arithmetic units, and developed abstract models for applying approximate-computing principles to AI workloads and hardware. The related paper, Approximate Computing for ML, provides a broader ML context for the project's system-stack perspective on hardware error and application quality.",
+          text: "Circuit-level approximation under aging and process-induced variability connects reduced timing margins in gate-level arithmetic units with the quality requirements of machine-learning workloads. The related paper, Approximate Computing for ML, provides a broader ML context for the project's system-stack perspective on hardware error and application quality.",
         },
       ],
       el: [
@@ -354,7 +354,7 @@ export const projects: Project[] = [
         },
         {
           type: "paragraph",
-          text: "Η συνεισφορά μου στην Έδρα Ενσωματωμένων Συστημάτων (CES), Τμήμα Πληροφορικής, Ινστιτούτο Τεχνολογίας Καρλσρούης (KIT) εστίασε στην προσέγγιση κυκλωμάτων υπό γήρανση και μεταβλητότητα κατασκευής. Μελέτησα μειωμένα περιθώρια χρονισμού σε κυκλώματα επιπέδου πυλών για μηχανική μάθηση, μεταξύ άλλων αριθμητικές μονάδες, και ανέπτυξα αφηρημένα μοντέλα για την εφαρμογή αρχών προσεγγιστικής υπολογιστικής σε φόρτους AI και στο υλικό τους. Έτσι συνδέεται το σφάλμα υλικού με την ποιότητα της εφαρμογής, σύμφωνα με τον ευρύτερο στόχο του ACCROSS.",
+          text: "Η προσέγγιση κυκλωμάτων υπό γήρανση και μεταβλητότητα κατασκευής συνδέει τα μειωμένα περιθώρια χρονισμού σε αριθμητικές μονάδες επιπέδου πυλών με τις απαιτήσεις ποιότητας των φόρτων μηχανικής μάθησης. Η σχετική εργασία Approximate Computing for ML παρέχει ευρύτερο πλαίσιο ML για τη διαστρωματική οπτική του έργου σχετικά με το σφάλμα υλικού και την ποιότητα εφαρμογών.",
         },
       ],
     },
@@ -510,10 +510,6 @@ export const projects: Project[] = [
           src: "/images/projects/smartbeeing/desk_showcase.jpg",
           alt: "SMARTBEEing project demonstration display",
         },
-        {
-          type: "paragraph",
-          text: "My contribution was the development of a digital signal-processing algorithm for analysing hive audio on an embedded co-processor, bringing acoustic monitoring into a resource-constrained field platform.",
-        },
       ],
       el: [
         {
@@ -533,10 +529,6 @@ export const projects: Project[] = [
           type: "image",
           src: "/images/projects/smartbeeing/desk_showcase.jpg",
           alt: "Εκθεσιακή παρουσίαση του έργου SMARTBEEing",
-        },
-        {
-          type: "paragraph",
-          text: "Η συνεισφορά μου ήταν η ανάπτυξη αλγορίθμου ψηφιακής επεξεργασίας σήματος για την ανάλυση ήχου της κυψέλης σε ενσωματωμένο συνεπεξεργαστή, εντάσσοντας την ακουστική παρακολούθηση σε πλατφόρμα πεδίου με περιορισμένους πόρους.",
         },
       ],
     },
@@ -583,10 +575,6 @@ export const projects: Project[] = [
           src: "/images/projects/ice/ice_box-1.png",
           alt: "Interactive ICE display showing digital cultural content and visitor information",
         },
-        {
-          type: "paragraph",
-          text: "My work focused on neural-network training and inference data preparation for the augmented-reality applications, together with system-specification analysis for the platform.",
-        },
       ],
       el: [
         {
@@ -606,10 +594,6 @@ export const projects: Project[] = [
           type: "image",
           src: "/images/projects/ice/ice_box-1.png",
           alt: "Διαδραστική οθόνη ICE με ψηφιακό πολιτιστικό περιεχόμενο και πληροφορίες επισκεπτών",
-        },
-        {
-          type: "paragraph",
-          text: "Η εργασία μου εστίασε στην προετοιμασία δεδομένων για εκπαίδευση και εκτέλεση νευρωνικών δικτύων στις εφαρμογές επαυξημένης πραγματικότητας, καθώς και στην ανάλυση προδιαγραφών της πλατφόρμας.",
         },
       ],
     },
