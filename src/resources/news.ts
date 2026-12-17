@@ -9,8 +9,8 @@ export type NewsItem = {
 export const news: NewsItem[] = [
   {
     date: "2027-01",
-    title: '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" published at ASP-DAC 2027',
-    text: "Conference paper published at the 32nd Asia and South Pacific Design Automation Conference (ASP-DAC).",
+    title: '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" accepted at ASP-DAC 2027',
+    text: "Our paper is accepted at the 32nd Asia and South Pacific Design Automation Conference (ASP-DAC).",
     link: "https://doi.org/10.1145/3840404.3860926",
     tag: "Paper",
   },

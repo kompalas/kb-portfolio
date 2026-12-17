@@ -9,7 +9,7 @@ import {
   Row,
   Schema,
 } from "@once-ui-system/core";
-import { home, about, person, baseURL } from "@/resources";
+import { home, about, person, baseURL, work } from "@/resources";
 import { NewsTimeline } from "@/components/HomeNews";
 import { ContactForm } from "@/components/ContactForm";
 import { getSiteLocale } from "@/utils/language";
@@ -109,6 +109,11 @@ export default async function Home() {
           {text.featuredProject}
         </Heading>
         <ProjectsGrid locale={locale} projects={projects} limit={3} />
+        <Row>
+          <Button href={work.path} variant="tertiary" size="s" suffixIcon="arrowRight">
+            {text.seeAllProjects}
+          </Button>
+        </Row>
       </Column>
       <ContactForm locale={locale} />
     </Column>

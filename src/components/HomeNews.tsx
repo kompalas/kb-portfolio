@@ -47,9 +47,9 @@ const greekTeachingItems: Record<string, { title: string; text: string }> = {
 };
 
 const greekPaperItems: Record<string, { title: string; text: string }> = {
-  '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" published at ASP-DAC 2027': {
+  '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" accepted at ASP-DAC 2027': {
     title: '"Co-Designing TinyML Accelerators on FPGAs via Approximate Matrix Decomposition" δημοσιεύτηκε στο ASP-DAC 2027',
-    text: "Δημοσίευση στα πρακτικά του 32ου Συνεδρίου Σχεδιασμού Αυτοματισμού Ασίας και Νότιου Ειρηνικού (ASP-DAC).",
+    text: "Αποδοχή δημοσίευσης στο ASP-DAC 2027.",
   },
 };
 
